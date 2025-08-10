@@ -1,0 +1,140 @@
+<?xml version="1.0" ?>
+<robot name="AURORA0_roverV2" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find AURORA0_roverV2_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find AURORA0_roverV2_description)/urdf/AURORA0_roverV2.trans" />
+<xacro:include filename="$(find AURORA0_roverV2_description)/urdf/AURORA0_roverV2.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-9.391146360435731e-09 -1.0633478055593593e-08 0.19478505845476227" rpy="0 0 0"/>
+    <mass value="88.73864103003383"/>
+    <inertia ixx="0.86098" iyy="0.974327" izz="1.533398" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="tire_RF_link_1">
+  <inertial>
+    <origin xyz="-0.03896421314599369 -0.3935364251121447 -3.2835573364475845e-07" rpy="0 0 0"/>
+    <mass value="1.7678597945747854"/>
+    <inertia ixx="0.002252" iyy="0.004438" izz="0.002252" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.22 -0.181036 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_RF_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.22 -0.181036 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_RF_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="tire_RB_link_1">
+  <inertial>
+    <origin xyz="-0.40103578685394814 -0.031464425112144784 -3.283557335892473e-07" rpy="0 0 0"/>
+    <mass value="1.7678597945747854"/>
+    <inertia ixx="0.002252" iyy="0.004438" izz="0.002252" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.22 0.181036 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_RB_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.22 0.181036 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_RB_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="tire_LF_link_1">
+  <inertial>
+    <origin xyz="-2.131459937715352e-07 -0.00749957488785527 -3.2835573365863624e-07" rpy="0 0 0"/>
+    <mass value="1.7678597945747854"/>
+    <inertia ixx="0.002252" iyy="0.004438" izz="0.002252" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.181036 -0.22 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_LF_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.181036 -0.22 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_LF_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="tire_LB_link_1">
+  <inertial>
+    <origin xyz="2.131460518361994e-07 -0.007499574887855298 -3.2835573364475845e-07" rpy="0 0 0"/>
+    <mass value="1.7678597945747854"/>
+    <inertia ixx="0.002252" iyy="0.004438" izz="0.002252" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.181036 -0.22 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_LB_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.181036 -0.22 -0.090208" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://AURORA0_roverV2_description/meshes/tire_LB_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 2" type="continuous">
+  <origin xyz="0.22 0.181036 0.090208" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="tire_RF_link_1"/>
+  <axis xyz="0.0 1.0 -0.0"/>
+</joint>
+
+<joint name="Revolute 3" type="continuous">
+  <origin xyz="0.22 -0.181036 0.090208" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="tire_RB_link_1"/>
+  <axis xyz="0.0 -1.0 0.0"/>
+</joint>
+
+<joint name="Revolute 4" type="continuous">
+  <origin xyz="0.181036 0.22 0.090208" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="tire_LF_link_1"/>
+  <axis xyz="-0.0 1.0 0.0"/>
+</joint>
+
+<joint name="Revolute 5" type="continuous">
+  <origin xyz="-0.181036 0.22 0.090208" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="tire_LB_link_1"/>
+  <axis xyz="-0.0 -1.0 -0.0"/>
+</joint>
+
+</robot>
